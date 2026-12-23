@@ -1,3 +1,20 @@
+# Sakura Legend (`yingrenchuanshuo`) — Coupled-Invariant Full-Stack Benchmark & Live PWA
+
+> **English Reviewer Entrypoint** | [Benchmark & Portfolio Overview](BENCHMARK_OVERVIEW.md) · [Case Study 1: Coupled Constraint Conflict (`docs/85`)](docs/en/infeasibility-case-study.md) · [Case Study 2: CI Verification Shortcuts & Mutation Guards (`docs/31`)](docs/en/verification-gaming-incidents.md) · [Live Demo](https://1449690477.github.io/yingrenchuanshuo/)
+
+**Sakura Legend** is an MIT-licensed, locally deterministic full-stack TypeScript / Vue 3 / Supabase engineering codebase and playable PWA (**692 commits**, **~145k LOC** app code, **~25k LOC** deterministic combat/economy simulation and asset-audit scripts, **232 test specs / 2,473 passing assertions**, **30 sequential client save-schema migrations `v0 -> v30`**, **12 Supabase Edge Functions**, **21 SQL migrations**, and a **Git worktree HTTP 409 lock bus**).
+
+Reproduce the full coupled-oracle verification suite locally in seconds (Node.js >= 24.15.0):
+
+```bash
+npm ci
+npm run verify
+```
+
+Companion open-source interactive systems & automated verification repos: [`moon-bullet`](https://github.com/1449690477/moon-bullet) (WebGL + Puppeteer headless visual/mobile-perf acceptance suites), [`susu-sgs`](https://github.com/1449690477/susu-sgs), [`susu-gomoku`](https://github.com/1449690477/susu-gomoku). See [`BENCHMARK_OVERVIEW.md`](BENCHMARK_OVERVIEW.md) for the full English technical index.
+
+---
+
 # 樱刃传说 · Sakura Legend
 
 > 二次元竖版放置类传奇手游 · 浏览器可玩 · 可安装到手机桌面
